@@ -10,10 +10,9 @@ Original file is located at
 # 1. Instal·lació de llibreries (S'executa cada vegada per seguretat)
 !pip install -q -U google-generativeai pypdf
 
+import streamlit as st
 import google.generativeai as genai
-from google.colab import files
 import pypdf
-import sys
 
 # 2. CONFIGURACIÓ - Posa aquí la teva clau!
 API_KEY = "AIzaSyB9xwDLPRmHS5jRXdLC35jxrBEfFeyekKk"
